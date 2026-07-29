@@ -1,6 +1,6 @@
 # Code for reproducing the SI-Mentor dataset
 
-Please see the `demo_pipeline.ipynb` Jupyter Notebook for the code to reproduce the SI-Mentor dataset.
+Please see the [`demo_pipeline.ipynb`](demo_pipeline.ipynb) Jupyter Notebook for the code to reproduce the SI-Mentor dataset.
 
 ## SI-Mentor - A Synthetic Sentiment-Enriched Dataset for Academic Thesis Supervisor Recommender Systems 
 
