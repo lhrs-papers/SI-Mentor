@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Borovič
+    given-names: Mladen
+    orcid: https://orcid.org/0000-0002-3925-5436
+  - family-names: Li Dobnik
+    given-names: Tom
+  - family-names: Pinter
+    given-names: Leon
+  - family-names: Ferme
+    given-names: Marko
+    orcid: https://orcid.org/0009-0007-0267-1982
+title: "SI-Mentor dataset"
+version: 1.0.0
+identifiers:
+  - type: doi
+    value: 10.57967/hf/9590
+date-released: 2026-07-20
